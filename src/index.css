@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Tight", "Inter", ui-sans-serif, sans-serif;
+  --color-ink-950: #0b0d0f;
+  --color-ink-900: #111417;
+  --color-ink-800: #171b1f;
+  --color-ink-700: #22282e;
+  --color-ink-600: #2f363d;
+  --color-steel-300: #c9d0d6;
+  --color-steel-400: #a3abb4;
+  --color-mint-400: #3fd6b0;
+  --color-mint-300: #7ff5d8;
+}
+
+html { -webkit-tap-highlight-color: transparent; }
+body { @apply text-slate-100 font-sans antialiased; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
